@@ -96,8 +96,11 @@
                            class="w-full mt-1 border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500">
                     @if($project->image)
                         <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">
-                            Current: <img src="{{ asset('storage/' . $project->image) }}" 
-                                          alt="{{ $project->title }}" class="h-20 mt-2 rounded">
+                            Current:
+
+                            <img src="{{ asset($project->image) }}" 
+                                alt="{{ $project->title }}" 
+                                class="h-20 mt-2 rounded">
                         </p>
                     @endif
                 </div>

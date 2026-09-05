@@ -35,8 +35,8 @@
                         
                         <!-- Skill Icon -->
                         @if($skill->image)
-                            <img src="{{ asset('storage/' . $skill->image) }}" alt="{{ $skill->name }}"
-                                 class="w-16 h-16 object-contain mb-4">
+                            <img src="{{ asset($skill->image) }}" alt="{{ $skill->name }}"
+                                class="w-16 h-16 object-contain mb-4">
                         @else
                             <div class="w-16 h-16 flex items-center justify-center bg-gray-200 dark:bg-red-800 rounded mb-4">
                                 <span class="text-xs text-gray-500 dark:text-red-300">No Icon</span>

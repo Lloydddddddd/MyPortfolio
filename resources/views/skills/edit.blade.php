@@ -48,8 +48,13 @@
                             class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-red-500 focus:border-red-500 transition">
 
                         @if ($skill->image)
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">Current Icon:</p>
-                            <img src="{{ asset('storage/' . $skill->image) }}" alt="{{ $skill->name }}" class="w-12 h-12 mt-1">
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                                Current Icon:
+                            </p>
+
+                            <img src="{{ asset($skill->image) }}" 
+                                alt="{{ $skill->name }}" 
+                                class="w-12 h-12 mt-1">
                         @endif
                     </div>
 

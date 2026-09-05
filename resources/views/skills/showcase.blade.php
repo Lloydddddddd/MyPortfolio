@@ -23,7 +23,7 @@
                         @forelse ($frontend as $skill)
                             <div class="relative flex flex-col items-center group">
                                 @if($skill->image)
-                                    <img src="{{ asset('storage/' . $skill->image) }}" alt="{{ $skill->name }}" 
+                                    <img src="{{ asset($skill->image) }}" alt="{{ $skill->name }}" 
                                          class="w-12 h-12 transform transition duration-300 group-hover:scale-110 group-hover:drop-shadow-[0_0_8px_rgba(220,38,38,0.7)]">
                                 @endif
                                 <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition-all duration-300 ease-in-out 
@@ -47,7 +47,7 @@
                         @forelse ($backend as $skill)
                             <div class="relative flex flex-col items-center group">
                                 @if($skill->image)
-                                    <img src="{{ asset('storage/' . $skill->image) }}" alt="{{ $skill->name }}" 
+                                    <img src="{{ asset($skill->image) }}" alt="{{ $skill->name }}" 
                                          class="w-12 h-12 transform transition duration-300 group-hover:scale-110 group-hover:drop-shadow-[0_0_8px_rgba(220,38,38,0.7)]">
                                 @endif
                                 <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition-all duration-300 ease-in-out 
@@ -71,7 +71,7 @@
                         @forelse ($database as $skill)
                             <div class="relative flex flex-col items-center group">
                                 @if($skill->image)
-                                    <img src="{{ asset('storage/' . $skill->image) }}" alt="{{ $skill->name }}" 
+                                    <img src="{{ asset($skill->image) }}" alt="{{ $skill->name }}"
                                          class="w-12 h-12 transform transition duration-300 group-hover:scale-110 group-hover:drop-shadow-[0_0_8px_rgba(220,38,38,0.7)]">
                                 @endif
                                 <span class="absolute -top-8 opacity-0 group-hover:opacity-100 transition-all duration-300 ease-in-out 

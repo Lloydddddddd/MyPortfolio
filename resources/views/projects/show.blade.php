@@ -35,9 +35,9 @@
 
                 <!-- Project Image -->
                 @if($project->image)
-                    <img src="{{ asset('storage/' . $project->image) }}" 
-                         alt="{{ $project->title }}" 
-                         class="mb-6 rounded-lg shadow-md">
+                    <img src="{{ asset($project->image) }}" 
+                        alt="{{ $project->title }}" 
+                        class="mb-6 rounded-lg shadow-md w-full">
                 @endif
 
                 <!-- Description -->
